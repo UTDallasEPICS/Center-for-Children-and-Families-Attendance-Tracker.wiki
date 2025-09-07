@@ -24,14 +24,14 @@ The purpose of this project is
 
 ### USER/ROLES
 
-*Student Intern*
+**Student Intern**
 - Log attendance as an intern
 - Submit reflections
 
-*Parent*
+**Parent**
 - Log attendance for their family
 
-*CCF Staff*
+**CCF Staff**
 - View attendance for interns and families
 - View student intern reports
 
