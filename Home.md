@@ -14,7 +14,7 @@ git clone github.com:UTDallasEPICS/Center-for-Children-and-Families-Attendance-T
 
 For markdown use this [cheat sheet](https://www.markdownguide.org/cheat-sheet/)
 
-For any files/images you include in your changes store them in an assets folder for you semester *Eg. Fall25/*
+For any files/images you include in your changes store them in an assets folder for your semester *Eg. Fall25/*
 
 ## Conceptual Overview
 
