@@ -48,8 +48,6 @@ The purpose of this project is
 
 ### System Administration Functionality
 
-### Non-functional Requirements
-
 ## Tech Stack
 - Frontend/Backend - Nuxt.js
 - Database - **Confirm with project partner**
