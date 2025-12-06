@@ -26,10 +26,9 @@ The purpose of this project is
 ### USER/ROLES
 
 ## [Student Intern](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Intern)
----
+
 ## [Site Manager](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Site-Manager)
 
-Site Managers oversee day-to-day operations at a specific site.
 ---
 
 ## Admin (CCF Program Admin)
