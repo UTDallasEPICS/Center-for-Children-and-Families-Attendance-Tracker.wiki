@@ -29,7 +29,7 @@ The purpose of this project is
 
 ## [Site Manager](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Site-Manager)
 
-## ## [Admin](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Admin)
+## [Admin](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Admin)
 
 
 
