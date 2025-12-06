@@ -12,11 +12,11 @@ The purpose of this project is
 
 ### USER/ROLES
 
-## [Student Intern](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Intern)
+ [Student Intern](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Intern)
 
-## [Site Manager](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Site-Manager)
+ [Site Manager](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Site-Manager)
 
-## [Admin](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Admin)
+ [Admin](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Admin)
 
 
 
