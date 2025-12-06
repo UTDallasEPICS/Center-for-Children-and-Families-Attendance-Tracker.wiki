@@ -25,7 +25,7 @@ The purpose of this project is
 
 ### USER/ROLES
 
-## [Link Text](Student Intern)
+## [link](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Intern)
 
 Student Interns are UTD students who support program delivery on-site.
 
