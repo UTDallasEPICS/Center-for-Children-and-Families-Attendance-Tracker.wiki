@@ -10,15 +10,42 @@ The purpose of this project is
 - Integrate with their existing database to automate updates
 - Provide an interface for interns to upload work
 
-### USER/ROLES
+## USER ROLES
 
-- [Student Intern](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Intern)
+### Student Interns
+Student Interns are UTD students who support program delivery on-site.
 
-- [Site Manager](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Site-Manager)
+**Interns can:**
 
-- [Admin](https://github.com/UTDallasEPICS/Center-for-Children-and-Families-Attendance-Tracker/wiki/Admin)
+- Clock in and clock out for their own shifts.
+- View their own attendance history and total hours.
+- Check in and check out participants during program sessions at their assigned site.
+- View participant and family information needed during active work hours.
+- check in participant and families during workhours.
+- Submit absence requests for upcoming shifts.
 
+### Site Manager
+Site Managers oversee day-to-day operations at a specific site.
 
+Site Managers can:
+
+- Do everything a Student Worker can do at their assigned site.
+- View live attendance status for all interns, student workers, and participants at their site.
+- Review attendance history and patterns (for example, repeated absences).
+- Approve or deny intern and student worker absence requests.
+- Receive alerts when participants miss required days or when interns are late or absent.
+- View and track which parent or guardian dropped off a participant each day.
+
+### Admin
+Admins are CCF staff who manage the overall system and all sites.
+
+**Admins can:**
+- Do everything a Site Manager can do across all sites.
+- Create, edit, and deactivate user accounts (interns, student workers, site managers, admins).
+- Assign roles and site placements for interns and student workers.
+- View participant and family information across all sites when required for coordination.
+- Configure site-level settings such as schedules, program times, and alert rules.
+- Access system-wide attendance summaries and reports for program evaluation.
 
 ## Functional Requirements
 
@@ -34,5 +61,4 @@ The purpose of this project is
 
 ## Tech Stack
 - Frontend/Backend - Nuxt.js
-- Database - **Confirm with project partner**
-- Testing - **To be decided**
+- Database - SQLite
