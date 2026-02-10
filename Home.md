@@ -8,7 +8,6 @@ This project is partnered with the Center for Children and Familes at UTD, and o
 The purpose of this project is 
 - Provide a streamlined way to track attendance of interns and families
 - Integrate with their existing database to automate updates
-- Provide an interface for interns to upload work
 
 ## USER ROLES
 
@@ -47,17 +46,39 @@ Admins are CCF staff who manage the overall system and all sites.
 - Configure site-level settings such as schedules, program times, and alert rules.
 - Access system-wide attendance summaries and reports for program evaluation.
 
-## Functional Requirements
+## Page Functional Requirements
 
-### Attendance Tracking Functionality
+### Login Page
 
-### Intern Reflection Functionality
+- Should allow users with a UTD account to login using UTD SSO
 
-### Login Functionality
+### Student Intern Attendance Page
 
-### Database Integration Functionality
+- Should allow interns to check in and check out
+- Should calculate hours worked and log them
+- Should provide calendar component with view of scheduled days and previous days
+- Calendar should show if day is upcoming, attended, or missed
+- Should allow users to request days off using calendar component
 
-### System Administration Functionality
+### Participant Checkin Page
+
+- Should allow interns to checkin a participating family for that day and location
+- Should dynamically display expected participants according to location
+- Should allow interns to submit form information for participant:
+    - Which family members participated
+    - Was an additional child not affiliated with Play With Me brought
+    - The name of an external agency if one joined that session
+    - Additional notes
+
+### Site Overview
+
+- Should display intern attendance info according to site: intern checkin status, intern checkin time
+- Should be accessible only to site manager and admin users
+- Site managers should only have access to information about the site they manage
+- Admins should have access to all site info
+- Should allow intern specific stats to be shown: Attendance history, email, number, etc.
+- Should allow daily checkin code for any specific site to be displayed
+- Should display broad statistics for attendance at that site
 
 ## Tech Stack
 - Frontend/Backend - Nuxt.js
