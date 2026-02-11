@@ -70,7 +70,7 @@ Admins are CCF staff who manage the overall system and all sites.
     - The name of an external agency if one joined that session
     - Additional notes
 
-### Site Overview
+### Site Overview Page
 
 - Should display intern attendance info according to site: intern checkin status, intern checkin time
 - Should be accessible only to site manager and admin users
@@ -79,6 +79,24 @@ Admins are CCF staff who manage the overall system and all sites.
 - Should allow intern specific stats to be shown: Attendance history, email, number, etc.
 - Should allow daily checkin code for any specific site to be displayed
 - Should display broad statistics for attendance at that site
+
+### Intern Directory Page
+
+- Should display a list of all interns and their assigned locations
+- Should be able to filter interns by location or locations
+- Should allow intern information to be edited by admin
+- Should be accessible only by admins
+- Should be capable of searching for interns by name or netid
+
+### Alerts Page
+
+- Should display relevant alerts based on role
+    - Alert interns about status of their absence requests
+    - Alert interns about changes in locations
+    - Alert site managers about missed attendance for interns
+    - Alert site managers when participants have missed a set number of days (confirm days with Adriana)
+    - Alert site managers about absence requests from interns
+- Should be able to filter alerts by type and status: Unread, Warning, Requests, All
 
 ## Tech Stack
 - Frontend/Backend - Nuxt.js
