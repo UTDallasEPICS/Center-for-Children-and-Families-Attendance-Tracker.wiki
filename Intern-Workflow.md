@@ -1,5 +1,3 @@
-## Intern Workflow
-
 Pages Involved: Home, Participant Check-in
 
 1. On a PWM program workday, an intern arrives at the site where they are scheduled to work and attempts to check in using their personal phone or a tablet provided at the center.
